@@ -41,7 +41,7 @@ A complete implementation of a RAG system for document-based question answering 
    uv pip install -e .
 
    # Or using pip
-   pip install -r requirements.txt
+   While going over scripts & cells, install dependencies accordingly
    ```
    # OR
 
